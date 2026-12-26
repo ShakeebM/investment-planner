@@ -1,5 +1,7 @@
 # Investment Planner
 
+**Live:** https://planner-production-cef79f3b.up.railway.app
+
 A web app where anyone can create an account, connect their own investment sources, and plan toward goals:
 
 - **Tickertape**: each person signs in on Tickertape's own page (OAuth). The app asks only for read access
